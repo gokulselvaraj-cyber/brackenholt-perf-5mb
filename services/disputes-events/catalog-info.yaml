@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: disputes-events
+spec:
+  type: service
+  owner: team-disputes
+  lifecycle: production

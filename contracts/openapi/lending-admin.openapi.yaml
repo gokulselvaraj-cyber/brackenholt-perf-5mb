@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: lending-admin
+  version: 1.0.0
+paths:
+  /v1/drawdowns:
+    post:
+      operationId: createDrawdown
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Drawdown'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Drawdown:
+      type: object
+      properties:
+        id:
+          type: string
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        term:
+          type: integer
+        score:
+          type: integer
+        attempts:
+          type: integer
+        currency:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        amount:
+          type: number
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        region:
+          type: string
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        note:
+          type: string
+        branchCode:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string

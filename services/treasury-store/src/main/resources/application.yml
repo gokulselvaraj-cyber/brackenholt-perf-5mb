@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: treasury-store
+server:
+  port: 8080
+treasury:
+  page-size: 50

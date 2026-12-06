@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: mortgages-admin
+server:
+  port: 8080
+mortgages:
+  page-size: 20

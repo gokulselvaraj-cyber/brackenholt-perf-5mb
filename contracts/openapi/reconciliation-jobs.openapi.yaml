@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-jobs
+  version: 1.0.0
+paths:
+  /v1/recon-breaks:
+    post:
+      operationId: createReconBreak
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReconBreak'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ReconBreak:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        expiryDate:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        active:
+          type: boolean
+        accountId:
+          type: string
+        reference:
+          type: string
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number

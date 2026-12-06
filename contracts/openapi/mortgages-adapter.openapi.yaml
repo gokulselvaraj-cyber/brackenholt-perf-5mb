@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: mortgages-adapter
+  version: 1.0.0
+paths:
+  /v1/valuations:
+    post:
+      operationId: createValuation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Valuation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Valuation:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        active:
+          type: boolean
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        reference:
+          type: string
+        createdAt:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        region:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        feeAmount:
+          type: number

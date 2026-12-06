@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: branch-jobs-3
+server:
+  port: 8080
+branch:
+  page-size: 50

@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-core
+  version: 1.0.0
+paths:
+  /v1/placements:
+    post:
+      operationId: createPlacement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Placement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Placement:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        approvedBy:
+          type: string
+        channel:
+          type: string
+        reference:
+          type: string
+        branchCode:
+          type: string
+        note:
+          type: string
+        score:
+          type: integer
+        dueDate:
+          type: string
+        region:
+          type: string
+        amount:
+          type: number
+        accountId:
+          type: string
+        term:
+          type: integer
+        createdAt:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        currency:
+          type: string
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        status:
+          type: string

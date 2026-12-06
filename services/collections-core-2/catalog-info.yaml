@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: collections-core-2
+spec:
+  type: service
+  owner: team-collections
+  lifecycle: production

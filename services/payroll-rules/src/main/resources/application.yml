@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: payroll-rules
+server:
+  port: 8080
+payroll:
+  page-size: 100

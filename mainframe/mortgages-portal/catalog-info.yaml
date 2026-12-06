@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mortgages-portal
+spec:
+  type: service
+  owner: team-mortgages
+  lifecycle: production

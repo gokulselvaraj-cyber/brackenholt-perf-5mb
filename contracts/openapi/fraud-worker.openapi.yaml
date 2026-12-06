@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-worker
+  version: 1.0.0
+paths:
+  /v1/alerts:
+    post:
+      operationId: createAlert
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Alert'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Alert:
+      type: object
+      properties:
+        id:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        reference:
+          type: string
+        externalId:
+          type: string
+        currency:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        ratePercent:
+          type: number
+        branchCode:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        riskBand:
+          type: string

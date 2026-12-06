@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: lending-store
+  version: 1.0.0
+paths:
+  /v1/loan-applications:
+    post:
+      operationId: createLoanApplication
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoanApplication'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    LoanApplication:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        channel:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        note:
+          type: string
+        updatedAt:
+          type: string
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        externalId:
+          type: string
+        feeAmount:
+          type: number
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        score:
+          type: integer

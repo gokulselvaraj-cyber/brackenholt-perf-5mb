@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: reporting-worker
+spec:
+  type: service
+  owner: team-reporting
+  lifecycle: production

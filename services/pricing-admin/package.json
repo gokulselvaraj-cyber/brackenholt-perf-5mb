@@ -1,0 +1,11 @@
+{
+  "name": "@retail/pricing-admin",
+  "version": "1.7.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

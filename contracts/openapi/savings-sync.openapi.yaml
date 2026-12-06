@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: savings-sync
+  version: 1.0.0
+paths:
+  /v1/withdrawals:
+    post:
+      operationId: createWithdrawal
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Withdrawal'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Withdrawal:
+      type: object
+      properties:
+        id:
+          type: string
+        expiryDate:
+          type: string
+        approvedBy:
+          type: string
+        note:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        externalId:
+          type: string
+        currency:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        score:
+          type: integer
+        channel:
+          type: string
+        amount:
+          type: number

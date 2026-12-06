@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: disputes-gateway
+  version: 1.0.0
+paths:
+  /v1/refunds:
+    post:
+      operationId: createRefund
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Refund'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Refund:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        branchCode:
+          type: string
+        channel:
+          type: string
+        dueDate:
+          type: string
+        limitAmount:
+          type: number
+        customerId:
+          type: string
+        term:
+          type: integer
+        createdAt:
+          type: string
+        riskBand:
+          type: string
+        region:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        priority:
+          type: integer
+        expiryDate:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        note:
+          type: string
+        feeAmount:
+          type: number

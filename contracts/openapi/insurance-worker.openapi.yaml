@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: insurance-worker
+  version: 1.0.0
+paths:
+  /v1/policys:
+    post:
+      operationId: createPolicy
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Policy'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Policy:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        reference:
+          type: string
+        score:
+          type: integer
+        accountId:
+          type: string
+        active:
+          type: boolean
+        term:
+          type: integer
+        status:
+          type: string
+        productCode:
+          type: string
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        reasonCode:
+          type: string

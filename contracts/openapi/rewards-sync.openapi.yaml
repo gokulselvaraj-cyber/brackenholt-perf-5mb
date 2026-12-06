@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: rewards-sync
+  version: 1.0.0
+paths:
+  /v1/redemptions:
+    post:
+      operationId: createRedemption
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Redemption'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Redemption:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        dueDate:
+          type: string
+        currency:
+          type: string
+        effectiveDate:
+          type: string
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        accountId:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        region:
+          type: string
+        approvedBy:
+          type: string
+        productCode:
+          type: string

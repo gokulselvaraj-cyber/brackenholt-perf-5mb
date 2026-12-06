@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: documents-insights
+server:
+  port: 8080
+documents:
+  page-size: 100

@@ -1,0 +1,11 @@
+{
+  "name": "@retail/branch-store-2",
+  "version": "1.20.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

@@ -1,0 +1,4 @@
+[project]
+name = "documents-core"
+version = "1.15.0"
+requires-python = ">=3.12"

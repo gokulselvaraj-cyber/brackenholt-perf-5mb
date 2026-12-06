@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: rewards-insights
+server:
+  port: 8080
+rewards:
+  page-size: 100

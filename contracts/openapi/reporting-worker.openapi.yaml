@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-worker
+  version: 1.0.0
+paths:
+  /v1/extracts:
+    post:
+      operationId: createExtract
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Extract'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Extract:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        ratePercent:
+          type: number
+        reference:
+          type: string
+        dueDate:
+          type: string
+        reasonCode:
+          type: string
+        expiryDate:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string
+        note:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        riskBand:
+          type: string
+        region:
+          type: string
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        status:
+          type: string
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        limitAmount:
+          type: number
+        externalId:
+          type: string

@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-ops-2
+  version: 1.0.0
+paths:
+  /v1/rules:
+    post:
+      operationId: createRule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Rule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Rule:
+      type: object
+      properties:
+        id:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        currency:
+          type: string
+        createdAt:
+          type: string
+        limitAmount:
+          type: number
+        channel:
+          type: string
+        status:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        region:
+          type: string
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        active:
+          type: boolean
+        effectiveDate:
+          type: string

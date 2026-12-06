@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: insurance-adapter-2
+  version: 1.0.0
+paths:
+  /v1/premiums:
+    post:
+      operationId: createPremium
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Premium'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Premium:
+      type: object
+      properties:
+        id:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        externalId:
+          type: string
+        region:
+          type: string
+        feeAmount:
+          type: number
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        currency:
+          type: string
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        reference:
+          type: string
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        priority:
+          type: integer

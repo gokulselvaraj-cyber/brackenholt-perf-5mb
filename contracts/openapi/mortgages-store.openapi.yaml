@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: mortgages-store
+  version: 1.0.0
+paths:
+  /v1/products:
+    post:
+      operationId: createProduct
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Product'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Product:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        expiryDate:
+          type: string
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        reference:
+          type: string
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        amount:
+          type: number
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        approvedBy:
+          type: string
+        customerId:
+          type: string
+        attempts:
+          type: integer
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        status:
+          type: string

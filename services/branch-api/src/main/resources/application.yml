@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: branch-api
+server:
+  port: 8080
+branch:
+  page-size: 100

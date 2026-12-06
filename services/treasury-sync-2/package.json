@@ -1,0 +1,11 @@
+{
+  "name": "@retail/treasury-sync-2",
+  "version": "1.11.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

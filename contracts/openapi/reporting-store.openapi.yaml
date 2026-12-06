@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-store
+  version: 1.0.0
+paths:
+  /v1/subscriptions:
+    post:
+      operationId: createSubscription
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Subscription'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Subscription:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        active:
+          type: boolean
+        channel:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string
+        ratePercent:
+          type: number
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        note:
+          type: string
+        term:
+          type: integer
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        reference:
+          type: string
+        createdAt:
+          type: string

@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: collections-worker
+spec:
+  type: service
+  owner: team-collections
+  lifecycle: production

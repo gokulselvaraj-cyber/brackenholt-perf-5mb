@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: mortgages-insights
+  version: 1.0.0
+paths:
+  /v1/redemptions:
+    post:
+      operationId: createRedemption
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Redemption'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Redemption:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        note:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        status:
+          type: string
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        term:
+          type: integer
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        region:
+          type: string
+        customerId:
+          type: string

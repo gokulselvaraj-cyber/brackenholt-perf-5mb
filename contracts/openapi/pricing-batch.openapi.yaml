@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: pricing-batch
+  version: 1.0.0
+paths:
+  /v1/bundles:
+    post:
+      operationId: createBundle
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Bundle'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Bundle:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        region:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        riskBand:
+          type: string
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        currency:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        status:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        note:
+          type: string

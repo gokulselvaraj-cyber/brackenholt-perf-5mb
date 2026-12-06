@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: documents-jobs
+server:
+  port: 8080
+documents:
+  page-size: 50

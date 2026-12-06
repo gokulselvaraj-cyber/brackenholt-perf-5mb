@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: onboarding-gateway
+spec:
+  type: service
+  owner: team-onboarding
+  lifecycle: production

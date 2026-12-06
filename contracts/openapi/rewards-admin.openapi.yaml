@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: rewards-admin
+  version: 1.0.0
+paths:
+  /v1/partners:
+    post:
+      operationId: createPartner
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Partner'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Partner:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        term:
+          type: integer
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        amount:
+          type: number
+        attempts:
+          type: integer
+        branchCode:
+          type: string
+        status:
+          type: string
+        channel:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        score:
+          type: integer
+        region:
+          type: string
+        feeAmount:
+          type: number
+        riskBand:
+          type: string

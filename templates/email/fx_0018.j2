@@ -1,0 +1,3 @@
+<p>Dear {{ customer.first_name }},</p>
+<p>Retries use exponential back-off starting at 200 ms, three attempts at most. On-call engineers should check the fx-batch dashboard before restarting pods. Alerts fire when the error rate is above 2% for ten minutes. The service reads its configuration from the Helm values file for each environment.</p>
+{% if reference %}<p>Reference: {{ reference }}</p>{% endif %}

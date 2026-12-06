@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: branch-sync
+  version: 1.0.0
+paths:
+  /v1/cash-drawers:
+    post:
+      operationId: createCashDrawer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CashDrawer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CashDrawer:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        active:
+          type: boolean
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        term:
+          type: integer
+        dueDate:
+          type: string
+        region:
+          type: string
+        ratePercent:
+          type: number
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        note:
+          type: string
+        score:
+          type: integer
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        createdAt:
+          type: string
+        status:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string

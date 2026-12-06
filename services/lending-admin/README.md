@@ -1,0 +1,5 @@
+# lending-admin
+
+Lending admin component (go).
+
+Owner: team-lending. Runs in the retail-platform namespace.

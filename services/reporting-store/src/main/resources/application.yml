@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: reporting-store
+server:
+  port: 8080
+reporting:
+  page-size: 50

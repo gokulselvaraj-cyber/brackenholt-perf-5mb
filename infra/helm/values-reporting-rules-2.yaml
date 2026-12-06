@@ -1,0 +1,4 @@
+image:
+  repository: registry.example/retail/reporting-rules-2
+  tag: "1.0.0"
+replicaCount: 1

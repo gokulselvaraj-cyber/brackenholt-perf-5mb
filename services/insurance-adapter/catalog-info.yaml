@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: insurance-adapter
+spec:
+  type: service
+  owner: team-insurance
+  lifecycle: production

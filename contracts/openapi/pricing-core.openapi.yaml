@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: pricing-core
+  version: 1.0.0
+paths:
+  /v1/tariffs:
+    post:
+      operationId: createTariff
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Tariff'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Tariff:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        note:
+          type: string
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer
+        amount:
+          type: number
+        priority:
+          type: integer
+        reference:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        currency:
+          type: string
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        term:
+          type: integer

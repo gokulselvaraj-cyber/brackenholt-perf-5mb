@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-worker-2
+  version: 1.0.0
+paths:
+  /v1/subscriptions:
+    post:
+      operationId: createSubscription
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Subscription'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Subscription:
+      type: object
+      properties:
+        id:
+          type: string
+        expiryDate:
+          type: string
+        reference:
+          type: string
+        note:
+          type: string
+        dueDate:
+          type: string
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        currency:
+          type: string
+        customerId:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        attempts:
+          type: integer
+        status:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        score:
+          type: integer
+        region:
+          type: string

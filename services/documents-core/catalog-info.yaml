@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: documents-core
+spec:
+  type: service
+  owner: team-documents
+  lifecycle: production

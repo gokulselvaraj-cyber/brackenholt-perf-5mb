@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-api
+  version: 1.0.0
+paths:
+  /v1/extracts:
+    post:
+      operationId: createExtract
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Extract'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Extract:
+      type: object
+      properties:
+        id:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        updatedAt:
+          type: string
+        accountId:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        expiryDate:
+          type: string
+        externalId:
+          type: string
+        ratePercent:
+          type: number
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        region:
+          type: string
+        branchCode:
+          type: string
+        note:
+          type: string
+        createdAt:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        status:
+          type: string
+        riskBand:
+          type: string

@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: onboarding-admin
+server:
+  port: 8080
+onboarding:
+  page-size: 100

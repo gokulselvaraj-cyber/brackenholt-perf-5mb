@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-api
+  version: 1.0.0
+paths:
+  /v1/match-groups:
+    post:
+      operationId: createMatchGroup
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MatchGroup'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    MatchGroup:
+      type: object
+      properties:
+        id:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        term:
+          type: integer
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        region:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        currency:
+          type: string
+        reference:
+          type: string
+        approvedBy:
+          type: string

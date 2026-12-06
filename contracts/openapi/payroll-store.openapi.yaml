@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: payroll-store
+  version: 1.0.0
+paths:
+  /v1/employers:
+    post:
+      operationId: createEmployer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Employer'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Employer:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        feeAmount:
+          type: number
+        reference:
+          type: string
+        limitAmount:
+          type: number
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        effectiveDate:
+          type: string
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string
+        region:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        score:
+          type: integer
+        accountId:
+          type: string
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        customerId:
+          type: string

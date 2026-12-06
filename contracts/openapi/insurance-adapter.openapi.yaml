@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: insurance-adapter
+  version: 1.0.0
+paths:
+  /v1/claims:
+    post:
+      operationId: createClaim
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Claim'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Claim:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        reasonCode:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        attempts:
+          type: integer
+        term:
+          type: integer
+        reference:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        region:
+          type: string
+        updatedAt:
+          type: string
+        status:
+          type: string
+        expiryDate:
+          type: string
+        currency:
+          type: string
+        score:
+          type: integer
+        customerId:
+          type: string
+        channel:
+          type: string
+        amount:
+          type: number

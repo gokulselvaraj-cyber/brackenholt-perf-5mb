@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: pricing-admin
+  version: 1.0.0
+paths:
+  /v1/discounts:
+    post:
+      operationId: createDiscount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Discount'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Discount:
+      type: object
+      properties:
+        id:
+          type: string
+        customerId:
+          type: string
+        note:
+          type: string
+        expiryDate:
+          type: string
+        region:
+          type: string
+        branchCode:
+          type: string
+        productCode:
+          type: string
+        attempts:
+          type: integer
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        active:
+          type: boolean
+        channel:
+          type: string
+        currency:
+          type: string
+        reference:
+          type: string
+        ratePercent:
+          type: number

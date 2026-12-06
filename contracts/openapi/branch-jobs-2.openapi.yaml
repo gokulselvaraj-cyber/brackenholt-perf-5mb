@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: branch-jobs-2
+  version: 1.0.0
+paths:
+  /v1/appointments:
+    post:
+      operationId: createAppointment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Appointment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Appointment:
+      type: object
+      properties:
+        id:
+          type: string
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        priority:
+          type: integer
+        active:
+          type: boolean
+        status:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number

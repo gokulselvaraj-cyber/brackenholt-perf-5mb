@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fx-store
+  version: 1.0.0
+paths:
+  /v1/fx-trades:
+    post:
+      operationId: createFxTrade
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxTrade'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxTrade:
+      type: object
+      properties:
+        id:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        score:
+          type: integer
+        accountId:
+          type: string
+        term:
+          type: integer
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        productCode:
+          type: string
+        amount:
+          type: number
+        status:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string

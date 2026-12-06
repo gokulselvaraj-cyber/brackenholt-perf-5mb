@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-gateway
+  version: 1.0.0
+paths:
+  /v1/risk-scores:
+    post:
+      operationId: createRiskScore
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RiskScore'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RiskScore:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        riskBand:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        term:
+          type: integer
+        customerId:
+          type: string
+        limitAmount:
+          type: number
+        branchCode:
+          type: string
+        score:
+          type: integer
+        reference:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        note:
+          type: string

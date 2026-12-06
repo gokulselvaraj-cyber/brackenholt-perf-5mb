@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fx-portal-2
+  version: 1.0.0
+paths:
+  /v1/nettings:
+    post:
+      operationId: createNetting
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Netting'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Netting:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        currency:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        customerId:
+          type: string
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        feeAmount:
+          type: number
+        priority:
+          type: integer
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        region:
+          type: string
+        score:
+          type: integer
+        limitAmount:
+          type: number
+        status:
+          type: string
+        channel:
+          type: string
+        expiryDate:
+          type: string

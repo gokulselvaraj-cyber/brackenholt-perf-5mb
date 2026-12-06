@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: savings-ops
+  version: 1.0.0
+paths:
+  /v1/deposits:
+    post:
+      operationId: createDeposit
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Deposit'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Deposit:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        score:
+          type: integer
+        accountId:
+          type: string
+        externalId:
+          type: string
+        customerId:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        active:
+          type: boolean
+        dueDate:
+          type: string
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        status:
+          type: string

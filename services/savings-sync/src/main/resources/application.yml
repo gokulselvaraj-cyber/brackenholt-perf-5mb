@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: savings-sync
+server:
+  port: 8080
+savings:
+  page-size: 50

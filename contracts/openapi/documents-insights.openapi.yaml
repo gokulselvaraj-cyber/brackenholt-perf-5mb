@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: documents-insights
+  version: 1.0.0
+paths:
+  /v1/retention-rules:
+    post:
+      operationId: createRetentionRule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RetentionRule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RetentionRule:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        customerId:
+          type: string
+        term:
+          type: integer
+        amount:
+          type: number
+        productCode:
+          type: string
+        priority:
+          type: integer
+        dueDate:
+          type: string
+        region:
+          type: string
+        expiryDate:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        status:
+          type: string
+        reference:
+          type: string
+        riskBand:
+          type: string
+        note:
+          type: string
+        feeAmount:
+          type: number

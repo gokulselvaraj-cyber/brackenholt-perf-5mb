@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: rewards-gateway
+  version: 1.0.0
+paths:
+  /v1/partners:
+    post:
+      operationId: createPartner
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Partner'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Partner:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        active:
+          type: boolean
+        accountId:
+          type: string
+        channel:
+          type: string
+        amount:
+          type: number
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        note:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer

@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-core
+  version: 1.0.0
+paths:
+  /v1/subscriptions:
+    post:
+      operationId: createSubscription
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Subscription'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Subscription:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        channel:
+          type: string
+        active:
+          type: boolean
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        productCode:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string

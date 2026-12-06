@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: documents-core
+  version: 1.0.0
+paths:
+  /v1/documents:
+    post:
+      operationId: createDocument
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Document'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        region:
+          type: string
+        score:
+          type: integer
+        reasonCode:
+          type: string
+        channel:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        priority:
+          type: integer
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        status:
+          type: string
+        reference:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string
+        customerId:
+          type: string
+        accountId:
+          type: string

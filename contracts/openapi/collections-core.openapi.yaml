@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: collections-core
+  version: 1.0.0
+paths:
+  /v1/plans:
+    post:
+      operationId: createPlan
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Plan'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Plan:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        reference:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        accountId:
+          type: string
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        score:
+          type: integer
+        status:
+          type: string
+        currency:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        feeAmount:
+          type: number
+        note:
+          type: string
+        approvedBy:
+          type: string

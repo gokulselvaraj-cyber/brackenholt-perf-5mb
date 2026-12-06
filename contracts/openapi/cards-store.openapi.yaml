@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: cards-store
+  version: 1.0.0
+paths:
+  /v1/authorisations:
+    post:
+      operationId: createAuthorisation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Authorisation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Authorisation:
+      type: object
+      properties:
+        id:
+          type: string
+        expiryDate:
+          type: string
+        effectiveDate:
+          type: string
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        term:
+          type: integer
+        region:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        note:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        productCode:
+          type: string
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        status:
+          type: string

@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: documents-adapter
+server:
+  port: 8080
+documents:
+  page-size: 20

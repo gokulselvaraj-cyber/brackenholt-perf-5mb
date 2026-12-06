@@ -1,0 +1,5 @@
+# rewards-sync
+
+Rewards sync component (python).
+
+Owner: team-rewards. Runs in the retail-platform namespace.

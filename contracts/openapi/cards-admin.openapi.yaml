@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: cards-admin
+  version: 1.0.0
+paths:
+  /v1/tokens:
+    post:
+      operationId: createToken
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Token'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Token:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        productCode:
+          type: string
+        currency:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        accountId:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        branchCode:
+          type: string
+        dueDate:
+          type: string
+        customerId:
+          type: string
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        reference:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        approvedBy:
+          type: string
+        limitAmount:
+          type: number

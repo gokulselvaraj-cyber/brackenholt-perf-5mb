@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: collections-store-2
+  version: 1.0.0
+paths:
+  /v1/write-offs:
+    post:
+      operationId: createWriteOff
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WriteOff'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    WriteOff:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        reference:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        approvedBy:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        createdAt:
+          type: string
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string

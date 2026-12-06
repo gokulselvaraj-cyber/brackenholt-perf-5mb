@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: pricing-rules
+  version: 1.0.0
+paths:
+  /v1/discounts:
+    post:
+      operationId: createDiscount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Discount'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Discount:
+      type: object
+      properties:
+        id:
+          type: string
+        reference:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        expiryDate:
+          type: string
+        score:
+          type: integer
+        term:
+          type: integer
+        note:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        attempts:
+          type: integer
+        limitAmount:
+          type: number
+        region:
+          type: string
+        updatedAt:
+          type: string
+        accountId:
+          type: string
+        dueDate:
+          type: string
+        priority:
+          type: integer
+        amount:
+          type: number
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        currency:
+          type: string

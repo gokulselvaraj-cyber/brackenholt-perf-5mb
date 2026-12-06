@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: onboarding-events-2
+  version: 1.0.0
+paths:
+  /v1/referrals:
+    post:
+      operationId: createReferral
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Referral'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Referral:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        region:
+          type: string
+        score:
+          type: integer
+        accountId:
+          type: string
+        currency:
+          type: string
+        updatedAt:
+          type: string
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        channel:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        note:
+          type: string
+        limitAmount:
+          type: number
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        reference:
+          type: string
+        dueDate:
+          type: string

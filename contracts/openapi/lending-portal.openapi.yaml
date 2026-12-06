@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: lending-portal
+  version: 1.0.0
+paths:
+  /v1/repayments:
+    post:
+      operationId: createRepayment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Repayment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Repayment:
+      type: object
+      properties:
+        id:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        accountId:
+          type: string
+        externalId:
+          type: string
+        productCode:
+          type: string
+        amount:
+          type: number
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number
+        region:
+          type: string
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        term:
+          type: integer

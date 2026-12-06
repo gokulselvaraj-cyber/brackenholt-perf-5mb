@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: payroll-store
+server:
+  port: 8080
+payroll:
+  page-size: 50

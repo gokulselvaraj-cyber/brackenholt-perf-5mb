@@ -1,0 +1,11 @@
+{
+  "name": "@retail/fraud-insights",
+  "version": "1.15.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

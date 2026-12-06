@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: collections-core-2
+  version: 1.0.0
+paths:
+  /v1/write-offs:
+    post:
+      operationId: createWriteOff
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WriteOff'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    WriteOff:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        priority:
+          type: integer
+        branchCode:
+          type: string
+        amount:
+          type: number
+        reference:
+          type: string
+        attempts:
+          type: integer
+        region:
+          type: string
+        productCode:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        active:
+          type: boolean
+        note:
+          type: string
+        expiryDate:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string

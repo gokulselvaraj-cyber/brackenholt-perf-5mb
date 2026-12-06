@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-admin
+  version: 1.0.0
+paths:
+  /v1/counterpartys:
+    post:
+      operationId: createCounterparty
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Counterparty'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Counterparty:
+      type: object
+      properties:
+        id:
+          type: string
+        region:
+          type: string
+        status:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        term:
+          type: integer
+        limitAmount:
+          type: number
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        active:
+          type: boolean
+        customerId:
+          type: string
+        createdAt:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        productCode:
+          type: string
+        riskBand:
+          type: string

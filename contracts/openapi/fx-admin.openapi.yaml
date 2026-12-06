@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fx-admin
+  version: 1.0.0
+paths:
+  /v1/confirmations:
+    post:
+      operationId: createConfirmation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Confirmation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Confirmation:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string
+        updatedAt:
+          type: string
+        term:
+          type: integer
+        productCode:
+          type: string
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        score:
+          type: integer
+        accountId:
+          type: string
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        effectiveDate:
+          type: string
+        note:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        reference:
+          type: string
+        region:
+          type: string

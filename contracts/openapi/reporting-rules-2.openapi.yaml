@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-rules-2
+  version: 1.0.0
+paths:
+  /v1/schedules:
+    post:
+      operationId: createSchedule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Schedule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Schedule:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer
+        amount:
+          type: number
+        accountId:
+          type: string
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        region:
+          type: string
+        productCode:
+          type: string
+        term:
+          type: integer
+        approvedBy:
+          type: string
+        channel:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number

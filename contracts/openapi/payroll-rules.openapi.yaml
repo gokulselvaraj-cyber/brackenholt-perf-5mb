@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: payroll-rules
+  version: 1.0.0
+paths:
+  /v1/deductions:
+    post:
+      operationId: createDeduction
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Deduction'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Deduction:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        term:
+          type: integer
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        region:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string

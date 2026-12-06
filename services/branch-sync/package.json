@@ -1,0 +1,11 @@
+{
+  "name": "@retail/branch-sync",
+  "version": "1.17.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

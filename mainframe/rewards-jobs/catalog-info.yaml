@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rewards-jobs
+spec:
+  type: service
+  owner: team-rewards
+  lifecycle: production

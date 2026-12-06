@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: documents-admin
+  version: 1.0.0
+paths:
+  /v1/retention-rules:
+    post:
+      operationId: createRetentionRule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RetentionRule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RetentionRule:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        status:
+          type: string
+        customerId:
+          type: string
+        active:
+          type: boolean
+        priority:
+          type: integer
+        createdAt:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        externalId:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        feeAmount:
+          type: number
+        amount:
+          type: number
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer

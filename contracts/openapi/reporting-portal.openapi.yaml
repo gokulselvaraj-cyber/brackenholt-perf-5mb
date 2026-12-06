@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-portal
+  version: 1.0.0
+paths:
+  /v1/schedules:
+    post:
+      operationId: createSchedule
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Schedule'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Schedule:
+      type: object
+      properties:
+        id:
+          type: string
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        currency:
+          type: string
+        dueDate:
+          type: string
+        status:
+          type: string
+        effectiveDate:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        branchCode:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        amount:
+          type: number
+        term:
+          type: integer
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        note:
+          type: string
+        accountId:
+          type: string

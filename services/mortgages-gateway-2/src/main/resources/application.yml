@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: mortgages-gateway-2
+server:
+  port: 8080
+mortgages:
+  page-size: 20

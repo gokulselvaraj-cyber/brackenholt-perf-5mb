@@ -1,0 +1,4 @@
+image:
+  repository: registry.example/retail/payroll-store
+  tag: "1.0.0"
+replicaCount: 2

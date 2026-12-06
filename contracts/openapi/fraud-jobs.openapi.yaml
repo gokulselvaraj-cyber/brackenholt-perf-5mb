@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-jobs
+  version: 1.0.0
+paths:
+  /v1/watchlists:
+    post:
+      operationId: createWatchlist
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Watchlist'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Watchlist:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        active:
+          type: boolean
+        region:
+          type: string
+        customerId:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        channel:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        reference:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        currency:
+          type: string
+        expiryDate:
+          type: string
+        priority:
+          type: integer

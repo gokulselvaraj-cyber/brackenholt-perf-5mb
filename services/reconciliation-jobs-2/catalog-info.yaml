@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: reconciliation-jobs-2
+spec:
+  type: service
+  owner: team-reconciliation
+  lifecycle: production

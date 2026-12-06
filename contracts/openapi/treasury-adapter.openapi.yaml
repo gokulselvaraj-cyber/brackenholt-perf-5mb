@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-adapter
+  version: 1.0.0
+paths:
+  /v1/counterpartys:
+    post:
+      operationId: createCounterparty
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Counterparty'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Counterparty:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        effectiveDate:
+          type: string
+        accountId:
+          type: string
+        score:
+          type: integer
+        channel:
+          type: string
+        productCode:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        currency:
+          type: string
+        active:
+          type: boolean
+        note:
+          type: string
+        reference:
+          type: string
+        limitAmount:
+          type: number
+        region:
+          type: string
+        externalId:
+          type: string
+        status:
+          type: string

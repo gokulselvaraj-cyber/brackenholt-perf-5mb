@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: rewards-admin
+server:
+  port: 8080
+rewards:
+  page-size: 20

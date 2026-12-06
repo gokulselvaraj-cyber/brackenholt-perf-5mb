@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: lending-worker
+  version: 1.0.0
+paths:
+  /v1/drawdowns:
+    post:
+      operationId: createDrawdown
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Drawdown'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Drawdown:
+      type: object
+      properties:
+        id:
+          type: string
+        productCode:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        currency:
+          type: string
+        accountId:
+          type: string
+        priority:
+          type: integer
+        approvedBy:
+          type: string
+        feeAmount:
+          type: number
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        region:
+          type: string
+        externalId:
+          type: string
+        riskBand:
+          type: string
+        score:
+          type: integer
+        branchCode:
+          type: string
+        dueDate:
+          type: string
+        status:
+          type: string
+        term:
+          type: integer

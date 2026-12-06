@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: insurance-jobs
+  version: 1.0.0
+paths:
+  /v1/policys:
+    post:
+      operationId: createPolicy
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Policy'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Policy:
+      type: object
+      properties:
+        id:
+          type: string
+        limitAmount:
+          type: number
+        status:
+          type: string
+        score:
+          type: integer
+        reference:
+          type: string
+        feeAmount:
+          type: number
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        accountId:
+          type: string
+        active:
+          type: boolean
+        priority:
+          type: integer
+        term:
+          type: integer
+        note:
+          type: string
+        branchCode:
+          type: string
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        amount:
+          type: number
+        currency:
+          type: string
+        effectiveDate:
+          type: string

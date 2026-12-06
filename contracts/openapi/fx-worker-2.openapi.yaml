@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fx-worker-2
+  version: 1.0.0
+paths:
+  /v1/fx-trades:
+    post:
+      operationId: createFxTrade
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxTrade'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxTrade:
+      type: object
+      properties:
+        id:
+          type: string
+        active:
+          type: boolean
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        term:
+          type: integer
+        customerId:
+          type: string
+        region:
+          type: string
+        reference:
+          type: string
+        productCode:
+          type: string
+        note:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        updatedAt:
+          type: string
+        attempts:
+          type: integer
+        amount:
+          type: number
+        currency:
+          type: string
+        priority:
+          type: integer
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number

@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: onboarding-gateway-2
+  version: 1.0.0
+paths:
+  /v1/invitations:
+    post:
+      operationId: createInvitation
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Invitation'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Invitation:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        expiryDate:
+          type: string
+        priority:
+          type: integer
+        amount:
+          type: number
+        productCode:
+          type: string
+        term:
+          type: integer
+        updatedAt:
+          type: string
+        limitAmount:
+          type: number
+        currency:
+          type: string
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        channel:
+          type: string
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        externalId:
+          type: string
+        status:
+          type: string
+        region:
+          type: string
+        score:
+          type: integer

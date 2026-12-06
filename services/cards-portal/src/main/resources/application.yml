@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: cards-portal
+server:
+  port: 8080
+cards:
+  page-size: 20

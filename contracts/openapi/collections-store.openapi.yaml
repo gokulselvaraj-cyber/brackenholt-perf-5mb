@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: collections-store
+  version: 1.0.0
+paths:
+  /v1/contact-attempts:
+    post:
+      operationId: createContactAttempt
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ContactAttempt'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ContactAttempt:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        externalId:
+          type: string
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        region:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        updatedAt:
+          type: string
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        status:
+          type: string

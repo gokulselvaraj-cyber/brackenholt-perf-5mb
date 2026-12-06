@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-sync
+  version: 1.0.0
+paths:
+  /v1/liquidity-positions:
+    post:
+      operationId: createLiquidityPosition
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LiquidityPosition'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    LiquidityPosition:
+      type: object
+      properties:
+        id:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        productCode:
+          type: string
+        externalId:
+          type: string
+        customerId:
+          type: string
+        attempts:
+          type: integer
+        branchCode:
+          type: string
+        note:
+          type: string
+        dueDate:
+          type: string
+        score:
+          type: integer
+        currency:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        term:
+          type: integer
+        updatedAt:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        ratePercent:
+          type: number

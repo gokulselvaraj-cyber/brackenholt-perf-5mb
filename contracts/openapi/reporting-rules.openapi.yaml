@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reporting-rules
+  version: 1.0.0
+paths:
+  /v1/extracts:
+    post:
+      operationId: createExtract
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Extract'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Extract:
+      type: object
+      properties:
+        id:
+          type: string
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        branchCode:
+          type: string
+        approvedBy:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        riskBand:
+          type: string
+        score:
+          type: integer
+        region:
+          type: string
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        accountId:
+          type: string
+        currency:
+          type: string
+        status:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string

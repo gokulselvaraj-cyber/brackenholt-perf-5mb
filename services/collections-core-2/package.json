@@ -1,0 +1,11 @@
+{
+  "name": "@retail/collections-core-2",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

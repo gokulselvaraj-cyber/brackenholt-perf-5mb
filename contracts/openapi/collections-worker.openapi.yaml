@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: collections-worker
+  version: 1.0.0
+paths:
+  /v1/contact-attempts:
+    post:
+      operationId: createContactAttempt
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ContactAttempt'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ContactAttempt:
+      type: object
+      properties:
+        id:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        term:
+          type: integer
+        dueDate:
+          type: string
+        channel:
+          type: string
+        accountId:
+          type: string
+        limitAmount:
+          type: number
+        customerId:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        ratePercent:
+          type: number

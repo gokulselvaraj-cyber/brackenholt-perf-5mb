@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-adapter-2
+  version: 1.0.0
+paths:
+  /v1/placements:
+    post:
+      operationId: createPlacement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Placement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Placement:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        amount:
+          type: number
+        dueDate:
+          type: string
+        currency:
+          type: string
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer

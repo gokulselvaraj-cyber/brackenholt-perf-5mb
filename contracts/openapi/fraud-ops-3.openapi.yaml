@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-ops-3
+  version: 1.0.0
+paths:
+  /v1/alerts:
+    post:
+      operationId: createAlert
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Alert'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Alert:
+      type: object
+      properties:
+        id:
+          type: string
+        attempts:
+          type: integer
+        reference:
+          type: string
+        branchCode:
+          type: string
+        score:
+          type: integer
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        dueDate:
+          type: string
+        channel:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        active:
+          type: boolean
+        createdAt:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        ratePercent:
+          type: number
+        limitAmount:
+          type: number
+        region:
+          type: string

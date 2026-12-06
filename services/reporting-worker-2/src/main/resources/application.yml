@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: reporting-worker-2
+server:
+  port: 8080
+reporting:
+  page-size: 100

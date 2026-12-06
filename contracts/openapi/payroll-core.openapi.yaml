@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: payroll-core
+  version: 1.0.0
+paths:
+  /v1/pay-runs:
+    post:
+      operationId: createPayRun
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PayRun'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    PayRun:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        createdAt:
+          type: string
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        feeAmount:
+          type: number
+        riskBand:
+          type: string
+        currency:
+          type: string
+        region:
+          type: string
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        note:
+          type: string
+        active:
+          type: boolean
+        priority:
+          type: integer
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number

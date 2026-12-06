@@ -1,0 +1,4 @@
+image:
+  repository: registry.example/retail/lending-insights
+  tag: "1.0.0"
+replicaCount: 3

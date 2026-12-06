@@ -1,0 +1,4 @@
+[project]
+name = "documents-ops-2"
+version = "1.14.0"
+requires-python = ">=3.12"

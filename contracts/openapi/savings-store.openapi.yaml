@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: savings-store
+  version: 1.0.0
+paths:
+  /v1/rate-changes:
+    post:
+      operationId: createRateChange
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RateChange'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RateChange:
+      type: object
+      properties:
+        id:
+          type: string
+        reasonCode:
+          type: string
+        active:
+          type: boolean
+        limitAmount:
+          type: number
+        note:
+          type: string
+        expiryDate:
+          type: string
+        region:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        reference:
+          type: string
+        channel:
+          type: string
+        status:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        effectiveDate:
+          type: string

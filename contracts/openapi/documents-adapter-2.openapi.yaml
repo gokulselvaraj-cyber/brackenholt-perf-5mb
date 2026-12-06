@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: documents-adapter-2
+  version: 1.0.0
+paths:
+  /v1/templates:
+    post:
+      operationId: createTemplate
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Template'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Template:
+      type: object
+      properties:
+        id:
+          type: string
+        region:
+          type: string
+        expiryDate:
+          type: string
+        branchCode:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        channel:
+          type: string
+        priority:
+          type: integer
+        accountId:
+          type: string
+        ratePercent:
+          type: number
+        reference:
+          type: string
+        amount:
+          type: number
+        score:
+          type: integer
+        feeAmount:
+          type: number
+        dueDate:
+          type: string
+        customerId:
+          type: string
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        externalId:
+          type: string

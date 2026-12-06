@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-events
+  version: 1.0.0
+paths:
+  /v1/liquidity-positions:
+    post:
+      operationId: createLiquidityPosition
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LiquidityPosition'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    LiquidityPosition:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        productCode:
+          type: string
+        currency:
+          type: string
+        note:
+          type: string
+        term:
+          type: integer
+        priority:
+          type: integer
+        branchCode:
+          type: string
+        riskBand:
+          type: string
+        status:
+          type: string
+        channel:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        active:
+          type: boolean
+        customerId:
+          type: string

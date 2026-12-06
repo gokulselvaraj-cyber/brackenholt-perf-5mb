@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: cards-events
+  version: 1.0.0
+paths:
+  /v1/tokens:
+    post:
+      operationId: createToken
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Token'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Token:
+      type: object
+      properties:
+        id:
+          type: string
+        branchCode:
+          type: string
+        note:
+          type: string
+        term:
+          type: integer
+        feeAmount:
+          type: number
+        status:
+          type: string
+        score:
+          type: integer
+        currency:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        productCode:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        accountId:
+          type: string
+        customerId:
+          type: string
+        reference:
+          type: string
+        dueDate:
+          type: string
+        updatedAt:
+          type: string
+        ratePercent:
+          type: number
+        limitAmount:
+          type: number

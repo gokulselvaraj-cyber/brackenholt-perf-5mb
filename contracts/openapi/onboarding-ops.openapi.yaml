@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: onboarding-ops
+  version: 1.0.0
+paths:
+  /v1/applicants:
+    post:
+      operationId: createApplicant
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Applicant'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Applicant:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        externalId:
+          type: string
+        attempts:
+          type: integer
+        dueDate:
+          type: string
+        accountId:
+          type: string
+        region:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        score:
+          type: integer
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        approvedBy:
+          type: string
+        currency:
+          type: string
+        active:
+          type: boolean
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string

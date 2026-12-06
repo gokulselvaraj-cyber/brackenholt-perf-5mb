@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-gateway
+  version: 1.0.0
+paths:
+  /v1/placements:
+    post:
+      operationId: createPlacement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Placement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Placement:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        customerId:
+          type: string
+        ratePercent:
+          type: number
+        dueDate:
+          type: string
+        attempts:
+          type: integer
+        feeAmount:
+          type: number
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        reference:
+          type: string
+        note:
+          type: string
+        channel:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string

@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: documents-adapter-3
+  version: 1.0.0
+paths:
+  /v1/documents:
+    post:
+      operationId: createDocument
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Document'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Document:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string
+        amount:
+          type: number
+        expiryDate:
+          type: string
+        active:
+          type: boolean
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        customerId:
+          type: string
+        note:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string
+        attempts:
+          type: integer
+        channel:
+          type: string
+        riskBand:
+          type: string
+        currency:
+          type: string
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        productCode:
+          type: string

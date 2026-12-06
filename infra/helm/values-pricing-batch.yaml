@@ -1,0 +1,4 @@
+image:
+  repository: registry.example/retail/pricing-batch
+  tag: "1.0.0"
+replicaCount: 2

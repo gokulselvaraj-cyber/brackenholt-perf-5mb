@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-jobs-2
+  version: 1.0.0
+paths:
+  /v1/match-groups:
+    post:
+      operationId: createMatchGroup
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MatchGroup'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    MatchGroup:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        createdAt:
+          type: string
+        accountId:
+          type: string
+        customerId:
+          type: string
+        reference:
+          type: string
+        channel:
+          type: string
+        branchCode:
+          type: string
+        updatedAt:
+          type: string
+        status:
+          type: string
+        region:
+          type: string
+        expiryDate:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer
+        note:
+          type: string
+        active:
+          type: boolean
+        productCode:
+          type: string
+        effectiveDate:
+          type: string
+        term:
+          type: integer
+        currency:
+          type: string
+        amount:
+          type: number

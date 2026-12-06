@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: documents-jobs
+  version: 1.0.0
+paths:
+  /v1/templates:
+    post:
+      operationId: createTemplate
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Template'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Template:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        reference:
+          type: string
+        customerId:
+          type: string
+        riskBand:
+          type: string
+        priority:
+          type: integer
+        score:
+          type: integer
+        branchCode:
+          type: string
+        amount:
+          type: number
+        reasonCode:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        active:
+          type: boolean
+        currency:
+          type: string
+        feeAmount:
+          type: number
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        limitAmount:
+          type: number
+        expiryDate:
+          type: string

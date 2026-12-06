@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: reconciliation-gateway
+  version: 1.0.0
+paths:
+  /v1/adjustments:
+    post:
+      operationId: createAdjustment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Adjustment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Adjustment:
+      type: object
+      properties:
+        id:
+          type: string
+        currency:
+          type: string
+        channel:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        reasonCode:
+          type: string
+        updatedAt:
+          type: string
+        accountId:
+          type: string
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        feeAmount:
+          type: number
+        active:
+          type: boolean
+        dueDate:
+          type: string
+        expiryDate:
+          type: string
+        priority:
+          type: integer
+        ratePercent:
+          type: number
+        riskBand:
+          type: string
+        attempts:
+          type: integer
+        status:
+          type: string
+        createdAt:
+          type: string
+        reference:
+          type: string

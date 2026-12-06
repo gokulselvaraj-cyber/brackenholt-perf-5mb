@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: lending-adapter-2
+server:
+  port: 8080
+lending:
+  page-size: 50

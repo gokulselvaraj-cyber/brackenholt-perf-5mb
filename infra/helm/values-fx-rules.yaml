@@ -1,0 +1,4 @@
+image:
+  repository: registry.example/retail/fx-rules
+  tag: "1.0.0"
+replicaCount: 2

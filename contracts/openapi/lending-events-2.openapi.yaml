@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: lending-events-2
+  version: 1.0.0
+paths:
+  /v1/arrangements:
+    post:
+      operationId: createArrangement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Arrangement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Arrangement:
+      type: object
+      properties:
+        id:
+          type: string
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        region:
+          type: string
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        effectiveDate:
+          type: string
+        accountId:
+          type: string
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        branchCode:
+          type: string
+        term:
+          type: integer
+        status:
+          type: string
+        reference:
+          type: string
+        score:
+          type: integer
+        currency:
+          type: string
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        priority:
+          type: integer
+        limitAmount:
+          type: number

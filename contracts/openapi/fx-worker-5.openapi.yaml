@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fx-worker-5
+  version: 1.0.0
+paths:
+  /v1/fx-quotes:
+    post:
+      operationId: createFxQuote
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxQuote'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxQuote:
+      type: object
+      properties:
+        id:
+          type: string
+        externalId:
+          type: string
+        expiryDate:
+          type: string
+        currency:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        term:
+          type: integer
+        effectiveDate:
+          type: string
+        reasonCode:
+          type: string
+        accountId:
+          type: string
+        channel:
+          type: string
+        feeAmount:
+          type: number
+        customerId:
+          type: string
+        amount:
+          type: number
+        createdAt:
+          type: string
+        riskBand:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        note:
+          type: string
+        attempts:
+          type: integer
+        priority:
+          type: integer

@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rewards-admin-2
+spec:
+  type: service
+  owner: team-rewards
+  lifecycle: production

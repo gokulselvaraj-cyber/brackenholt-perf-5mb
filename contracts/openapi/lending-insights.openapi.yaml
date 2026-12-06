@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: lending-insights
+  version: 1.0.0
+paths:
+  /v1/collaterals:
+    post:
+      operationId: createCollateral
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Collateral'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Collateral:
+      type: object
+      properties:
+        id:
+          type: string
+        region:
+          type: string
+        riskBand:
+          type: string
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        expiryDate:
+          type: string
+        ratePercent:
+          type: number
+        customerId:
+          type: string
+        score:
+          type: integer
+        reference:
+          type: string
+        term:
+          type: integer
+        updatedAt:
+          type: string
+        reasonCode:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        branchCode:
+          type: string
+        externalId:
+          type: string

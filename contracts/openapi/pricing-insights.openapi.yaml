@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: pricing-insights
+  version: 1.0.0
+paths:
+  /v1/tariffs:
+    post:
+      operationId: createTariff
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Tariff'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Tariff:
+      type: object
+      properties:
+        id:
+          type: string
+        attempts:
+          type: integer
+        active:
+          type: boolean
+        score:
+          type: integer
+        status:
+          type: string
+        accountId:
+          type: string
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        productCode:
+          type: string
+        reference:
+          type: string
+        customerId:
+          type: string
+        region:
+          type: string
+        branchCode:
+          type: string
+        amount:
+          type: number
+        term:
+          type: integer
+        createdAt:
+          type: string
+        feeAmount:
+          type: number
+        channel:
+          type: string
+        limitAmount:
+          type: number
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string

@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: disputes-events
+  version: 1.0.0
+paths:
+  /v1/resolutions:
+    post:
+      operationId: createResolution
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Resolution'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Resolution:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          type: string
+        updatedAt:
+          type: string
+        approvedBy:
+          type: string
+        reasonCode:
+          type: string
+        term:
+          type: integer
+        attempts:
+          type: integer
+        score:
+          type: integer
+        amount:
+          type: number
+        branchCode:
+          type: string
+        reference:
+          type: string
+        region:
+          type: string
+        customerId:
+          type: string
+        currency:
+          type: string
+        ratePercent:
+          type: number
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        priority:
+          type: integer
+        productCode:
+          type: string

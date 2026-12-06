@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: cards-adapter
+  version: 1.0.0
+paths:
+  /v1/settlements:
+    post:
+      operationId: createSettlement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Settlement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Settlement:
+      type: object
+      properties:
+        id:
+          type: string
+        note:
+          type: string
+        attempts:
+          type: integer
+        productCode:
+          type: string
+        accountId:
+          type: string
+        limitAmount:
+          type: number
+        reference:
+          type: string
+        updatedAt:
+          type: string
+        externalId:
+          type: string
+        term:
+          type: integer
+        ratePercent:
+          type: number
+        amount:
+          type: number
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        region:
+          type: string
+        createdAt:
+          type: string
+        approvedBy:
+          type: string
+        currency:
+          type: string
+        expiryDate:
+          type: string
+        dueDate:
+          type: string

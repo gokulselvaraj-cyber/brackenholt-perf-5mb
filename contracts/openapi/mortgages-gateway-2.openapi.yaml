@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: mortgages-gateway-2
+  version: 1.0.0
+paths:
+  /v1/redemptions:
+    post:
+      operationId: createRedemption
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Redemption'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Redemption:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        riskBand:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        priority:
+          type: integer
+        createdAt:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        feeAmount:
+          type: number
+        amount:
+          type: number
+        reference:
+          type: string
+        externalId:
+          type: string
+        channel:
+          type: string
+        region:
+          type: string
+        customerId:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        status:
+          type: string

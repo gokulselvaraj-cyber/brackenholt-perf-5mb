@@ -1,0 +1,11 @@
+{
+  "name": "@retail/onboarding-gateway",
+  "version": "1.9.0",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

@@ -1,0 +1,4 @@
+[project]
+name = "payroll-store-2"
+version = "1.9.0"
+requires-python = ">=3.12"

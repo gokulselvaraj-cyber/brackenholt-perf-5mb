@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: treasury-store
+  version: 1.0.0
+paths:
+  /v1/placements:
+    post:
+      operationId: createPlacement
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Placement'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Placement:
+      type: object
+      properties:
+        id:
+          type: string
+        customerId:
+          type: string
+        reasonCode:
+          type: string
+        productCode:
+          type: string
+        limitAmount:
+          type: number
+        priority:
+          type: integer
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        channel:
+          type: string
+        branchCode:
+          type: string
+        reference:
+          type: string
+        active:
+          type: boolean
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        riskBand:
+          type: string
+        feeAmount:
+          type: number
+        externalId:
+          type: string
+        approvedBy:
+          type: string
+        expiryDate:
+          type: string
+        amount:
+          type: number
+        dueDate:
+          type: string

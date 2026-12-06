@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: branch-store-2
+spec:
+  type: service
+  owner: team-branch
+  lifecycle: production

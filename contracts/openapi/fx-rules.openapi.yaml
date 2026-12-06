@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fx-rules
+  version: 1.0.0
+paths:
+  /v1/fx-quotes:
+    post:
+      operationId: createFxQuote
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FxQuote'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    FxQuote:
+      type: object
+      properties:
+        id:
+          type: string
+        ratePercent:
+          type: number
+        updatedAt:
+          type: string
+        term:
+          type: integer
+        note:
+          type: string
+        reference:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        riskBand:
+          type: string
+        score:
+          type: integer
+        channel:
+          type: string
+        customerId:
+          type: string
+        priority:
+          type: integer
+        region:
+          type: string
+        dueDate:
+          type: string
+        approvedBy:
+          type: string
+        branchCode:
+          type: string
+        active:
+          type: boolean
+        effectiveDate:
+          type: string
+        attempts:
+          type: integer
+        status:
+          type: string

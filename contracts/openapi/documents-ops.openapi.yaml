@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: documents-ops
+  version: 1.0.0
+paths:
+  /v1/signatures:
+    post:
+      operationId: createSignature
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Signature'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Signature:
+      type: object
+      properties:
+        id:
+          type: string
+        term:
+          type: integer
+        productCode:
+          type: string
+        riskBand:
+          type: string
+        region:
+          type: string
+        approvedBy:
+          type: string
+        amount:
+          type: number
+        customerId:
+          type: string
+        effectiveDate:
+          type: string
+        priority:
+          type: integer
+        reference:
+          type: string
+        feeAmount:
+          type: number
+        updatedAt:
+          type: string
+        branchCode:
+          type: string
+        limitAmount:
+          type: number
+        reasonCode:
+          type: string
+        note:
+          type: string
+        ratePercent:
+          type: number
+        active:
+          type: boolean
+        externalId:
+          type: string
+        createdAt:
+          type: string

@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-adapter
+  version: 1.0.0
+paths:
+  /v1/risk-scores:
+    post:
+      operationId: createRiskScore
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RiskScore'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RiskScore:
+      type: object
+      properties:
+        id:
+          type: string
+        updatedAt:
+          type: string
+        createdAt:
+          type: string
+        dueDate:
+          type: string
+        productCode:
+          type: string
+        expiryDate:
+          type: string
+        customerId:
+          type: string
+        amount:
+          type: number
+        limitAmount:
+          type: number
+        note:
+          type: string
+        branchCode:
+          type: string
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        ratePercent:
+          type: number
+        attempts:
+          type: integer
+        accountId:
+          type: string
+        status:
+          type: string
+        priority:
+          type: integer
+        active:
+          type: boolean
+        region:
+          type: string
+        reference:
+          type: string

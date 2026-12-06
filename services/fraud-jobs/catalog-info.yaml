@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: fraud-jobs
+spec:
+  type: service
+  owner: team-fraud
+  lifecycle: production

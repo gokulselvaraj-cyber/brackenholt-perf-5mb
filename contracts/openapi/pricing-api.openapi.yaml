@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: pricing-api
+  version: 1.0.0
+paths:
+  /v1/discounts:
+    post:
+      operationId: createDiscount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Discount'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Discount:
+      type: object
+      properties:
+        id:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        reference:
+          type: string
+        branchCode:
+          type: string
+        status:
+          type: string
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        expiryDate:
+          type: string
+        term:
+          type: integer
+        accountId:
+          type: string
+        priority:
+          type: integer
+        currency:
+          type: string
+        externalId:
+          type: string
+        dueDate:
+          type: string
+        channel:
+          type: string
+        attempts:
+          type: integer
+        note:
+          type: string
+        limitAmount:
+          type: number
+        reasonCode:
+          type: string
+        feeAmount:
+          type: number

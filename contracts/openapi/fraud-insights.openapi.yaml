@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-insights
+  version: 1.0.0
+paths:
+  /v1/risk-scores:
+    post:
+      operationId: createRiskScore
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RiskScore'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    RiskScore:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+        priority:
+          type: integer
+        branchCode:
+          type: string
+        active:
+          type: boolean
+        riskBand:
+          type: string
+        status:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        channel:
+          type: string
+        externalId:
+          type: string
+        createdAt:
+          type: string
+        customerId:
+          type: string
+        dueDate:
+          type: string
+        score:
+          type: integer
+        note:
+          type: string
+        reference:
+          type: string
+        expiryDate:
+          type: string
+        reasonCode:
+          type: string
+        feeAmount:
+          type: number
+        productCode:
+          type: string

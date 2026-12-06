@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: savings-insights
+  version: 1.0.0
+paths:
+  /v1/withdrawals:
+    post:
+      operationId: createWithdrawal
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Withdrawal'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Withdrawal:
+      type: object
+      properties:
+        id:
+          type: string
+        currency:
+          type: string
+        region:
+          type: string
+        reasonCode:
+          type: string
+        createdAt:
+          type: string
+        term:
+          type: integer
+        priority:
+          type: integer
+        feeAmount:
+          type: number
+        accountId:
+          type: string
+        note:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        productCode:
+          type: string
+        dueDate:
+          type: string
+        effectiveDate:
+          type: string
+        active:
+          type: boolean
+        approvedBy:
+          type: string
+        updatedAt:
+          type: string
+        riskBand:
+          type: string
+        externalId:
+          type: string
+        branchCode:
+          type: string

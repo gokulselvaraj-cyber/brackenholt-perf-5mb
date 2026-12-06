@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: branch-api
+  version: 1.0.0
+paths:
+  /v1/branchs:
+    post:
+      operationId: createBranch
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Branch'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Branch:
+      type: object
+      properties:
+        id:
+          type: string
+        createdAt:
+          type: string
+        active:
+          type: boolean
+        amount:
+          type: number
+        feeAmount:
+          type: number
+        approvedBy:
+          type: string
+        currency:
+          type: string
+        riskBand:
+          type: string
+        reference:
+          type: string
+        priority:
+          type: integer
+        term:
+          type: integer
+        region:
+          type: string
+        expiryDate:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        score:
+          type: integer
+        note:
+          type: string
+        dueDate:
+          type: string
+        effectiveDate:
+          type: string
+        customerId:
+          type: string
+        externalId:
+          type: string

@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: savings-store
+spec:
+  type: service
+  owner: team-savings
+  lifecycle: production

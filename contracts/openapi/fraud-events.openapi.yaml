@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: fraud-events
+  version: 1.0.0
+paths:
+  /v1/case-files:
+    post:
+      operationId: createCaseFile
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CaseFile'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    CaseFile:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        externalId:
+          type: string
+        updatedAt:
+          type: string
+        amount:
+          type: number
+        reference:
+          type: string
+        accountId:
+          type: string
+        productCode:
+          type: string
+        note:
+          type: string
+        region:
+          type: string
+        term:
+          type: integer
+        reasonCode:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        priority:
+          type: integer
+        customerId:
+          type: string
+        branchCode:
+          type: string
+        expiryDate:
+          type: string
+        score:
+          type: integer
+        effectiveDate:
+          type: string
+        feeAmount:
+          type: number

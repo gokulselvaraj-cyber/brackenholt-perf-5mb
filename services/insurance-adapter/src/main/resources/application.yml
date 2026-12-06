@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: insurance-adapter
+server:
+  port: 8080
+insurance:
+  page-size: 20

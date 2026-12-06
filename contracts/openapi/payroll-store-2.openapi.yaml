@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: payroll-store-2
+  version: 1.0.0
+paths:
+  /v1/pay-runs:
+    post:
+      operationId: createPayRun
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PayRun'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    PayRun:
+      type: object
+      properties:
+        id:
+          type: string
+        riskBand:
+          type: string
+        dueDate:
+          type: string
+        amount:
+          type: number
+        branchCode:
+          type: string
+        reasonCode:
+          type: string
+        limitAmount:
+          type: number
+        accountId:
+          type: string
+        customerId:
+          type: string
+        updatedAt:
+          type: string
+        feeAmount:
+          type: number
+        attempts:
+          type: integer
+        channel:
+          type: string
+        effectiveDate:
+          type: string
+        approvedBy:
+          type: string
+        createdAt:
+          type: string
+        productCode:
+          type: string
+        ratePercent:
+          type: number
+        term:
+          type: integer
+        priority:
+          type: integer
+        active:
+          type: boolean

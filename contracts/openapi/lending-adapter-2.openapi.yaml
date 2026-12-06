@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: lending-adapter-2
+  version: 1.0.0
+paths:
+  /v1/collaterals:
+    post:
+      operationId: createCollateral
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Collateral'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Collateral:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        active:
+          type: boolean
+        feeAmount:
+          type: number
+        productCode:
+          type: string
+        approvedBy:
+          type: string
+        score:
+          type: integer
+        ratePercent:
+          type: number
+        status:
+          type: string
+        branchCode:
+          type: string
+        customerId:
+          type: string
+        limitAmount:
+          type: number
+        updatedAt:
+          type: string
+        priority:
+          type: integer
+        note:
+          type: string
+        createdAt:
+          type: string
+        attempts:
+          type: integer
+        expiryDate:
+          type: string
+        riskBand:
+          type: string
+        term:
+          type: integer
+        reference:
+          type: string

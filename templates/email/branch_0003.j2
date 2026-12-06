@@ -1,0 +1,3 @@
+<p>Dear {{ customer.first_name }},</p>
+<p>The nightly batch reconciles branch totals with the ledger before 02:00. Retries use exponential back-off starting at 200 ms, three attempts at most. Alerts fire when the error rate is above 2% for ten minutes. On-call engineers should check the branch-store-2 dashboard before restarting pods.</p>
+{% if reference %}<p>Reference: {{ reference }}</p>{% endif %}

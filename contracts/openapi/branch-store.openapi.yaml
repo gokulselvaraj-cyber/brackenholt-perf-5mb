@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: branch-store
+  version: 1.0.0
+paths:
+  /v1/appointments:
+    post:
+      operationId: createAppointment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Appointment'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Appointment:
+      type: object
+      properties:
+        id:
+          type: string
+        dueDate:
+          type: string
+        ratePercent:
+          type: number
+        branchCode:
+          type: string
+        effectiveDate:
+          type: string
+        channel:
+          type: string
+        active:
+          type: boolean
+        reasonCode:
+          type: string
+        riskBand:
+          type: string
+        amount:
+          type: number
+        externalId:
+          type: string
+        updatedAt:
+          type: string
+        currency:
+          type: string
+        customerId:
+          type: string
+        note:
+          type: string
+        productCode:
+          type: string
+        region:
+          type: string
+        accountId:
+          type: string
+        limitAmount:
+          type: number
+        createdAt:
+          type: string
+        status:
+          type: string

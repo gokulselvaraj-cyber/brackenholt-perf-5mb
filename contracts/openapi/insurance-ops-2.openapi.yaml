@@ -1,0 +1,63 @@
+openapi: 3.0.3
+info:
+  title: insurance-ops-2
+  version: 1.0.0
+paths:
+  /v1/premiums:
+    post:
+      operationId: createPremium
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Premium'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    Premium:
+      type: object
+      properties:
+        id:
+          type: string
+        effectiveDate:
+          type: string
+        branchCode:
+          type: string
+        attempts:
+          type: integer
+        reference:
+          type: string
+        accountId:
+          type: string
+        feeAmount:
+          type: number
+        amount:
+          type: number
+        riskBand:
+          type: string
+        customerId:
+          type: string
+        note:
+          type: string
+        createdAt:
+          type: string
+        status:
+          type: string
+        reasonCode:
+          type: string
+        currency:
+          type: string
+        approvedBy:
+          type: string
+        externalId:
+          type: string
+        score:
+          type: integer
+        active:
+          type: boolean
+        channel:
+          type: string
+        ratePercent:
+          type: number
